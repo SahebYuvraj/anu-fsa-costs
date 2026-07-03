@@ -1,0 +1,8 @@
+# Core dependencies for reading/writing the BOM workbooks.
+openpyxl>=3.1
+
+# Streamlit UI (app.py). Pulls in pandas itself, no need to list it separately.
+streamlit>=1.45
+
+# For running the test suite (tests/).
+pytest>=8.3

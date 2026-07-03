@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+~$*.xlsx
+.DS_Store
+
+# Real/example workbooks and reports stay local only — this app is
+# upload-based and doesn't need any bundled data to run or deploy.
+/data/
+/samples/
+/archive/
+*.xlsx
+*.csv
